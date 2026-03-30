@@ -1,0 +1,100 @@
+ 
+ AHMED ADNAN  
+      
+ 
+FINAL YEAR STUDENT BACHELORS IN SOFTWARE ENGINEERING 
+ 
+      
+ CONTACT   PROFILE    
+ 
+ 
+ 
+ 
+📞 Phone: 0323-4672092 
+📧 Email: ahmedadnan2188@gmail.com 
+💻 GitHub: github.com/ahmedadnan007 
+🔗 LinkedIn: 
+linkedin.com/in/ahmedadnan2188 
+ 
+EDUCATION 
+ 
+University of Lahore (UOL) 
+ – BS Software Engineering (2022–2026) 
+Government College University (GCU) 
+ – ICS (2020–2022) 
+ 
+ Software Engineering student and Full Stack Developer Intern passionate 
+about web & mobile apps, AI agents, and automation. Experienced in 
+delivering real-world solutions ranging from enterprise CRM integrations to 
+business chatbots and e-commerce platforms. Entrepreneurial founder of 
+Tasmay.pk and Tbazar, with proven skills in digital marketing (Google Ads 
+& Meta Ads). Awarded a 100% sports scholarship as a professional tennis 
+player, demonstrating discipline, teamwork, and leadership. 
+Proficient in modern frameworks such as Flask, Laravel, and Next.js with 
+Tailwind, alongside databases like MySQL and MongoDB. Skilled at 
+building both frontend and backend systems, including scalable APIs and 
+interactive dashboards. Hands-on experience with AI-driven automation 
+such as WhatsApp agents, LinkedIn bots, and voice-based calling agents for 
+real-world businesses. Always eager to learn and adapt, with a growth 
+mindset focused on solving problems and driving impact through 
+technology. 
+ 
+ 
+ SKILLS    EXPERIENCE    
+ 
+ 
+ Languages & Frameworks: 
+Python, C++, JavaScript, Next.js, 
+Flutter, Flask, Tailwind 
+ Databases: MySQL, MongoDB, 
+SQLite 
+ AI & Automation: OpenAI,  
+n8n, Workflow Automation, 
+WhatsApp/LinkedIn Bots, Voice 
+Calling Agents, Discord Bots 
+ Development:  Full-Stack Web 
+& Mobile Apps, REST APIs, 
+UI/UX Prototypes, Responsive & 
+Scalable Designs, Web Scraping, 
+GraphQL, Selenium 
+ Business & Marketing: Shopify, 
+Google Ads, Meta Ads, Social 
+Media Marketing, E-commerce 
+Strategy, Customer Engagement 
+ Soft Skills: Problem Solving, 
+Creativity, Communication, 
+Leadership, Team Collaboration, 
+Adaptability 
+ 
+ 
+ 
+  Full Stack Developer — Apex Group (July 2025 – Oct 2025) 
+• Built automation solutions including an airline WhatsApp agent, generic 
+booking bot with Google Calendar, and a LinkedIn automation bot. 
+• Developed a real estate calling agent that converses with clients, qualifies 
+leads, and books meetings. 
+• Contributed to InvestX platform (Next.js, Tailwind, MongoDB) across 
+frontend & backend. 
+• Designed multiple prototypes: Flutter food delivery app, Mehfil-e-Ghazal 
+app, and a timestamp app with editable location & time. 
+Intern — Salesforce | Systems Limited (Sept 2024 – Oct 2024) 
+• Gained exposure to Salesforce, Adobe, and Dynamics 365 CRM solutions. 
+• Learned enterprise-level software development practices and client 
+workflows. 
+Intern — Bitbash (Jan 2026-Feb 2026 ) 
+ • Developed an Upwork Job Discord Bot using Python, Selenium, 
+GraphQL, and SQLite to scrape and post jobs to Discord in real time with 
+Cloudflare bypass (0.7–1.2s response time). 
+• Implemented token refresh, session handling, duplicate detection, and an 
+asynchronous 24/7 monitoring system with threaded job alerts. 
+Founder — Tasmay.pk (Online Thrift Store) (2024–2025) 
+• Launched and scaled a profitable online store for pre-loved shoes. 
+• Handled social media, marketing, sales, and customer engagement, 
+growing brand presence through digital campaigns. 
+  
+ 
+
+ 
+ 
+ 
+ 
